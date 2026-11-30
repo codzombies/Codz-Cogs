@@ -44,7 +44,7 @@ class Brutus(commands.Cog):
     or user info (or all three with Check, like [p]check), only to you.
     """
 
-    __version__ = "1.1"
+    __version__ = "1.1.1"
 
     def __init__(self, bot: Red):
         self.bot = bot

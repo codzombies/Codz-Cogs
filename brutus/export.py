@@ -69,7 +69,7 @@ async def capture_ban_export(
         return None, "Messages not exported: couldn't read Defender's message cache"
     try:
         # Same output (and channel permission filtering) as the mod running [p]defender messages exportuser
-        lines = await defender.make_message_log(subject, guild=guild, requester=moderator, full_timestamps=True)
+        lines = await defender.make_message_log(subject, guild=guild, requester=moderator)
         total = await defender.get_total_recorded_messages(subject) if isinstance(subject, discord.Member) else None
     except Exception:
         log.error("Failed to build the ban message export for %s", target_id, exc_info=True)
