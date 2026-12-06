@@ -18,9 +18,3 @@ Mostly cogs that give admins more control over disabling/enabling features that 
 
 > [!NOTE]
 > Cogs that query the member list (requiring presence intent) are automatically locked behind Red's mod/admin checks.
-
-> [!CAUTION]
-> Cogs not listed above or hidden are semi-private forks. As in, you would likely not want to run these on your server as they make modifications 
-> specifically for the Call of Duty Zombies Discord. These modifications may compromise their ability to run correctly in environments 
-> outside of that specific Discord, or have changes to security measures that might not be acceptable for standards enforced on verified 
-> cog creators.
