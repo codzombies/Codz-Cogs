@@ -66,7 +66,7 @@ class AddressConverter(commands.Converter):
 class Plutonium(commands.Cog):
     """Live status boards for Plutonium T4/T5/T6/IW5 gameservers (via gameserve.rs)."""
 
-    __version__ = "1.1.0"
+    __version__ = "1.1.1"
 
     def __init__(self, bot: Red) -> None:
         super().__init__()
@@ -336,6 +336,9 @@ class Plutonium(commands.Cog):
             )
             if self.api.last_error:
                 parts.append(f"last error: {self.api.last_error}")
+        elif self.api.last_error:
+            # An endpoint is failing but the others still work.
+            parts.append(f"degraded: {self.api.last_error}")
         return " \N{MIDDLE DOT} ".join(parts) or "API not queried yet"
 
     @pluto.command(name="settings", aliases=["showsettings", "show", "info"])
