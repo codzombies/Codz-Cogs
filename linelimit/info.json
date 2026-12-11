@@ -9,5 +9,8 @@
     "tags": [],
     "type": "COG",
     "end_user_data_statement": "This cog does not persistently store data or metadata about users.",
-    "min_bot_version": "3.5.0"
+    "min_bot_version": "3.5.0",
+    "required_privileged_intents": {
+        "message_content": "Used to count the lines in each message (and edited message) sent in the channels where a line limit is set, to delete messages over the limit and post them to the mod log. Without it, messages arrive with empty text and nothing is ever removed."
+    }
 }

@@ -15,5 +15,9 @@
     "tools"
   ],
   "end_user_data_statement": "This cog does not store end user data.",
-  "min_bot_version": "3.5.0"
+  "min_bot_version": "3.5.0",
+  "required_privileged_intents": {},
+  "optional_privileged_intents": {
+    "members": "Used to look up the checked user as a server member for their display name, flags (listflag) and Defender's message history. Without it, users missing from the cache are shown as \"Unknown User\" and their flags are skipped; the user info lookup and modlog cases still work."
+  }
 }

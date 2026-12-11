@@ -6,5 +6,6 @@
     "tags": ["stickers", "moderation", "control", "permissions"],
     "type": "COG",
     "min_bot_version": "3.5.10",
+    "required_privileged_intents": {},
     "end_user_data_statement": "This cog does not store any user data."
 }

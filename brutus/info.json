@@ -8,6 +8,9 @@
   "end_user_data_statement": "This cog does not persistently store data or metadata about users. Warnings, mutes and modlog cases it creates are stored by Red's Warnings and Mutes cogs and Red's modlog. When ban message export is turned on, a banned user's messages cached by Defender are posted as a file to a channel chosen by the server's admins.",
   "install_msg": "Thanks for installing Brutus. Load it, then run `[p]slash enablecog brutus` and `[p]slash sync` to add Warn, Mute, Kick, Ban and View User to the Apps menu of messages and users. These use all 5 message and 5 user entries Discord allows per bot. Set preset reasons with `[p]brutusset reasons`, and see everything with `[p]brutusset show`.\nThis is a long-term support (LTS) release: it only receives bug fixes and security fixes.",
   "min_bot_version": "3.5.21",
+  "required_privileged_intents": {
+    "members": "Used to look up the member an action targets (from the user or message context menu) so it can check role hierarchy and mod/admin status and carry out kicks, timeouts, mutes and warnings, and to show their member info. Without it, members aren't cached, so most targets look like they've left the server and only bans (by user ID) work."
+  },
   "min_python_version": [
     3,
     9,

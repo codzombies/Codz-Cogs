@@ -14,5 +14,6 @@
         "bancount"
     ],
     "min_bot_version": "3.5.0",
+    "required_privileged_intents": {},
     "hidden": false
 }

@@ -7,5 +7,9 @@
     "requirements": [],
     "tags": ["activity", "presence", "utility"],
     "min_bot_version": "3.5.21",
+    "required_privileged_intents": {
+        "members": "Used to load the server's member list (guild chunking) so the command can search every member, not only those already cached. Without it, the command can't run.",
+        "presences": "Used to read members' current activities (the game, app or music they're using) to find the ones matching the search. Without it, Discord sends no activities and the command never finds anyone."
+    },
     "end_user_data_statement": "This cog does not persistently store data or metadata about users."
 }

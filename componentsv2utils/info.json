@@ -20,6 +20,10 @@
     ],
     "requirements": ["PyYAML"],
     "min_bot_version": "3.5.21",
+    "required_privileged_intents": {},
+    "optional_privileged_intents": {
+        "message_content": "Used by `[p]cv2 download` to read the text, embeds and components of a linked message so it can be converted into an editable layout. Without it, this only works for messages the bot sent itself (such as layouts it posted); every other command works without it."
+    },
     "min_python_version": [3, 9, 0],
     "end_user_data_statement": "This cog stores the user ID of whoever saves a stored layout, to show its author. It does not store any other data about users."
 }
